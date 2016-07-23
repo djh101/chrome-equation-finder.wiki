@@ -1,4 +1,3 @@
-# Equations List
 ### Calculus
 * Derivative
 * Divergence Theorem
