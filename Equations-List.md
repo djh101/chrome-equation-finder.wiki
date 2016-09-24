@@ -1,4 +1,5 @@
 ### Calculus
+* d'Alambertian
 * Derivative
 * Divergence Theorem
 * Green's Identities
@@ -6,6 +7,7 @@
 
 ### Classical Mechanics
 * Center of Mass
+* Euler-Lagrange Equations
 * Gravitational Field
 * Hamilton's Equations
 * Kinematic Equations
@@ -23,6 +25,15 @@
 ### Differential Equations
 * Wave Equation
 
+### Differential Geometry
+* Christoffel Symbol
+* Covariant Derivative
+* Directional Covariant Derivative
+* Exterior Derivative
+* Geodesic Equation
+* Riemann Tensor
+* Vector Transformation Laws
+
 ### Electromagnetism
 * Ampere's Law
 * Biot-Savart Law
@@ -34,10 +45,15 @@
 * Magnetic Force
 * Maxwell's Equations
 * Motional EMF
+* Parallel Capacitors
+* Parallel Resistors
 * Poynting Vector
+* Series Capacitors
+* Series Resistors
 
 ### Fluid Mechanics
 * Bernoulli's Equation
+* Continuity Equation
 
 ### Optics
 * Malus's Law
@@ -45,6 +61,7 @@
 
 ### Precalculus
 * Change of Base
+* Quadratic Equation
 
 ### Quantum Mechanics
 * de Broglie Wavelength
@@ -65,6 +82,7 @@
 
 ### Special Relativity
 * Length Contraction
+* Lorentz Factor
 * Relativistic Energy
 * Time Dilation
 
