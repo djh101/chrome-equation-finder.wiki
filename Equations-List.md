@@ -17,6 +17,9 @@
 * Radial Acceleration
 * Reduced Mass
 
+### Complex Analysis
+* Kramers-Kronig Relations
+
 ### Coordinates
 * Cylindrical Coordinates
 * Polar Coordinates
@@ -26,13 +29,19 @@
 * Wave Equation
 
 ### Differential Geometry
+* Bianchi Identity
 * Christoffel Symbol
 * Covariant Derivative
 * Directional Covariant Derivative
+* Einstein Tensor
 * Exterior Derivative
 * Geodesic Equation
+* Killing's Equation
+* Ricci Scalar
+* Ricci Tensor
 * Riemann Tensor
 * Vector Transformation Laws
+* Weyl Tensor
 
 ### Electromagnetism
 * Ampere's Law
