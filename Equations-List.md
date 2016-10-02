@@ -1,24 +1,37 @@
 ### Calculus
+* Cyclical Rule
 * d'Alambertian
 * Derivative
 * Divergence Theorem
+* Fourier Transform
 * Green's Identities
 * Stoke's Theorem
 
+### Chemistry
+* Arrhenius Equation
+* Henderson-Hasselbalch Equation
+* pH
+
 ### Classical Mechanics
+* Action
 * Center of Mass
 * Euler-Lagrange Equations
 * Gravitational Field
 * Hamilton's Equations
 * Kinematic Equations
+* Lagrangian
+* Liouville's Theorem
 * Moment of Inertia
 * Newton's Law of Gravitation
 * Parallel Axis Theorem
+* Poisson Bracket
 * Radial Acceleration
 * Reduced Mass
 
 ### Complex Analysis
 * Kramers-Kronig Relations
+* Residue
+* Residue Theorem
 
 ### Coordinates
 * Cylindrical Coordinates
@@ -64,13 +77,23 @@
 * Bernoulli's Equation
 * Continuity Equation
 
+### Information Theory
+* Shannon Entropy
+
+### Linear Algebra
+* Cauchy-Schwarz Inequality
+
 ### Optics
 * Malus's Law
 * Snell's Law
 
 ### Precalculus
 * Change of Base
+* Half-Life
 * Quadratic Equation
+
+### Probability Theory
+* Variance
 
 ### Quantum Mechanics
 * de Broglie Wavelength
@@ -95,8 +118,22 @@
 * Relativistic Energy
 * Time Dilation
 
+### Statistical Mechanics
+* Partition Function
+
 ### Statistics
+* Normal Distribution
 * Standard Deviation
+
+### Thermodynamics
+* Enthalpy
+* Entropy
+* Gibbs Free Energy
+* Grand Potential
+* Helmholtz Free Energy
+* Ideal Gas Law
+* Maxwell Relations
+* Thermodynamic Potential Energy
 
 ### Trigonometry
 * Double Angle
@@ -110,6 +147,7 @@
 * Pythagorean Identity
 * Sum and Difference
 * Sum-to-Product
+* Triangle Inequality
 
 ### Waves
 * Doppler Effect
