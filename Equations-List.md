@@ -47,6 +47,7 @@
 * Covariant Derivative
 * Directional Covariant Derivative
 * Einstein Tensor
+* Einstein's Equation
 * Exterior Derivative
 * Geodesic Equation
 * Killing's Equation
@@ -61,6 +62,7 @@
 * Biot-Savart Law
 * Coulomb's Law
 * Electric Field
+* Electromagnetic Tensor
 * Faraday's Law
 * Gauss's Law
 * Lorentz Force
