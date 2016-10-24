@@ -1,0 +1,8 @@
+### Coordinates
+* Euclidean vectors are bolded using **\bvec{}**.
+* Spatial Euclidean vectors are denoted by **\bvec{r}**.
+* Spherical coordinates are denoted by **(r,θ,ϕ)**.
+* Polar coordinates are denoted by **(r,ϕ)** or **(s,ϕ)** if r is ambiguous.
+* Curves are denoted by **C** with differential **dl**.
+* Surfaces are denoted by **S** with differential **dS**.
+* Volumes are denoted by **V** with differential **d^3r**.
