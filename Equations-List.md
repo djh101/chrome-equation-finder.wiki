@@ -153,6 +153,9 @@
 * Euler's Equation
 * Euler's Identity
 * Half Angle
+* Hyperbolic Functions
+* Hyperbolic Double Angle
+* Hyperbolic Pythagorean Identity
 * Law of Cosines
 * Law of Sines
 * Power Reduction
