@@ -1,3 +1,6 @@
+### Algebra
+* Great Orthogonality Theorem
+
 ### Calculus
 * Cyclical Rule
 * d'Alambertian
@@ -39,6 +42,8 @@
 * Spherical Coordinates
 
 ### Differential Equations
+* Diffusion Equation
+* Heat Equation
 * Wave Equation
 
 ### Differential Geometry
@@ -95,11 +100,17 @@
 * Quadratic Equation
 
 ### Probability Theory
+* Bayes' Theorem
+* Conditional Probability
 * Variance
 
 ### Quantum Mechanics
 * de Broglie Wavelength
+* Dissipator
 * Ehrenfest's Theorem
+* Kraus Operators
+* Lindblad Superoperator
+* Liouville-von Neumann Equation
 * Pauli Matrices
 * Photon Energy
 * Photon Momentum
