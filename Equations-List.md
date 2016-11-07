@@ -51,11 +51,13 @@
 * Christoffel Symbol
 * Covariant Derivative
 * Directional Covariant Derivative
+* Hodge Star Operator
 * Einstein Tensor
 * Einstein's Equation
 * Exterior Derivative
 * Geodesic Equation
 * Killing's Equation
+* Parallel Transport
 * Ricci Scalar
 * Ricci Tensor
 * Riemann Tensor
@@ -65,7 +67,9 @@
 ### Electromagnetism
 * Ampere's Law
 * Biot-Savart Law
+* Claussius-Mossotti Formula
 * Coulomb's Law
+* Dielectric Constant
 * Electric Field
 * Electromagnetic Tensor
 * Faraday's Law
@@ -79,10 +83,14 @@
 * Poynting Vector
 * Series Capacitors
 * Series Resistors
+* Skin Depth
 
 ### Fluid Mechanics
 * Bernoulli's Equation
 * Continuity Equation
+
+### General Relativity
+* Schwarzschild Metric
 
 ### Geometry
 * Solid Angle
