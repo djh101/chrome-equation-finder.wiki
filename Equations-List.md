@@ -84,6 +84,9 @@
 * Bernoulli's Equation
 * Continuity Equation
 
+### Geometry
+* Solid Angle
+
 ### Information Theory
 * Shannon Entropy
 
