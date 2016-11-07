@@ -6,3 +6,6 @@
 * Curves are denoted by **C** with differential **dl**.
 * Surfaces are denoted by **S** with differential **dS**.
 * Volumes are denoted by **V** with differential **d^3r**.
+
+### Electromagnetism
+* The dielectric constant is denoted by **ϵ_r**.
