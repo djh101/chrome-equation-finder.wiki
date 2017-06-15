@@ -74,12 +74,14 @@
 * Electromagnetic Tensor
 * Faraday's Law
 * Gauss's Law
+* Laplace's Equation
 * Lorentz Force
 * Magnetic Force
 * Maxwell's Equations
 * Motional EMF
 * Parallel Capacitors
 * Parallel Resistors
+* Poisson's Equation
 * Poynting Vector
 * Series Capacitors
 * Series Resistors
@@ -120,6 +122,7 @@
 * de Broglie Wavelength
 * Dissipator
 * Ehrenfest's Theorem
+* Klein-Gordon Equation
 * Kraus Operators
 * Lindblad Superoperator
 * Liouville-von Neumann Equation
