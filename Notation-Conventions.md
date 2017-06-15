@@ -9,3 +9,6 @@
 
 ### Electromagnetism
 * The dielectric constant is denoted by **ϵ_r**.
+
+### Relativity
+* The (-+++) signature is used for the Minkowski metric.
