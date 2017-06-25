@@ -1,3 +1,6 @@
+### Constants
+* Constants are written using the siunitx **\SI{}{}** command followed by **\text{ (*Unit System*)}**.
+
 ### Coordinates
 * Euclidean vectors are bolded using **\bvec{}**.
 * Spatial Euclidean vectors are denoted by **\bvec{r}**.
