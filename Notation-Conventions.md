@@ -13,5 +13,8 @@
 ### Electromagnetism
 * The dielectric constant is denoted by **ϵ_r**.
 
+### Integrals
+* Due to the way MathJax displays multiple integrals, all integrals should use the single integral symbol (**\int** or **\oint**).
+
 ### Relativity
 * The (-+++) signature is used for the Minkowski metric.
